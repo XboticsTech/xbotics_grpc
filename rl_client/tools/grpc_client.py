@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PND Robot gRPC 命令行客户端。
+"""Xbotics Robot gRPC 命令行客户端。
 
 功能：
 - Tab 补全所有可用命令和参数
@@ -35,7 +35,7 @@ _HISTORY_LEN = 500
 class RobotCommandClient(cmd.Cmd):
     intro = (
         "╔══════════════════════════════════════════╗\n"
-        "║   PND Robot Control Client v1.0          ║\n"
+        "║   Xbotics Robot Control Client v1.0      ║\n"
         "║   Type 'help' for commands, Tab to complete ║\n"
         "╚══════════════════════════════════════════╝\n"
     )
@@ -402,7 +402,7 @@ class RobotCommandClient(cmd.Cmd):
 
 def main():
     import argparse
-    parser = argparse.ArgumentParser(description="PND Robot gRPC Client")
+    parser = argparse.ArgumentParser(description="Xbotics Robot gRPC Client")
     parser.add_argument("--addr", default="localhost:50051", help="Server address (host:port)")
     args = parser.parse_args()
 

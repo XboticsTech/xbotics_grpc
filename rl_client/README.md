@@ -1,4 +1,4 @@
-# PND Robot gRPC 客户端使用说明
+# Xbotics Robot gRPC 客户端使用说明
 
 上层运动控制通过 gRPC 接口实现。用户可参考内置客户端示例 `tools/grpc_client.py` 进行机器人控制，也可基于开放 API 自行构建客户端。
 
@@ -376,7 +376,7 @@ python3 tools/grpc_client.py --addr 192.168.1.100:50051
   Connected: 192.168.1.100:50051  |  FSM: STOP
 
 ╔══════════════════════════════════════════╗
-║   PND Robot Control Client v1.0          ║
+║   Xbotics Robot Control Client v1.0      ║
 ║   Type 'help' for commands, Tab to complete ║
 ╚══════════════════════════════════════════╝
 
@@ -485,7 +485,7 @@ class PndRobotClient:
 import argparse
 
 def main():
-    parser = argparse.ArgumentParser(description="PND Robot gRPC one-shot client")
+    parser = argparse.ArgumentParser(description="Xbotics Robot gRPC one-shot client")
     parser.add_argument("--addr", default="localhost:50051", help="机器人地址 host:port")
     parser.add_argument("--state", action="store_true", help="查询机器人状态")
     parser.add_argument("--mode", help="切换 FSM 状态，如 ZERO / STAND_WALK")
